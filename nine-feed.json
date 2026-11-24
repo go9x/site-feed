@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-11T17:25:00Z",
+ "updated": "2026-11-24T05:14:24Z",
  "events": [
   {
    "title": "AI for Sales (Q4 2026)",
@@ -48,8 +48,7 @@
    "start": "2026-11-19T16:00:00.000Z",
    "end": "2026-11-19T17:00:00.000Z",
    "cover": "https://assets-v2.circle.so/fvxsv6whv9tmkk6cj65oe27amp3i",
-   "circle": "https://academy.go9x.com/c/9x-live-d45ed9/grokbot-for-beginners",
-   "luma": "https://luma.com/9x-jmbc"
+   "circle": "https://academy.go9x.com/c/9x-live-d45ed9/grokbot-for-beginners"
   },
   {
    "title": "Building an AI Creative Team",
@@ -71,6 +70,25 @@
  ],
  "latest": [
   {
+   "kind": "Article",
+   "title": "ChatGPT Work Course: Free 3-Hour Training for Beginners",
+   "href": "/blog/chatgpt-work-course",
+   "img": "https://framerusercontent.com/images/RiVF0WxI5BX2JMrbyjoLIef1o6g.jpg?width=640"
+  },
+  {
+   "kind": "Video",
+   "meta": "3:14:17",
+   "title": "CHATGPT WORK FULL COURSE 3 HOURS For Beginners (2026)",
+   "href": "https://www.youtube.com/watch?v=oF8v3Vd2ur0",
+   "img": "https://i.ytimg.com/vi/oF8v3Vd2ur0/mqdefault.jpg"
+  },
+  {
+   "kind": "Article",
+   "title": "How to Brief ChatGPT Work (With a Prompt Template)",
+   "href": "/blog/how-to-brief-chatgpt-work",
+   "img": "https://framerusercontent.com/images/9qNFWKYaUkVISzvtuwMgjAF52I.jpg?width=640"
+  },
+  {
    "kind": "Video",
    "meta": "8:49",
    "title": "Stop Prompting AI. Do This Instead (ChatGPT Work)",
@@ -79,35 +97,16 @@
   },
   {
    "kind": "Article",
-   "title": "How to Build a Self-Improving AI Ad Creative System",
-   "href": "/blog/ai-ad-creative-system",
-   "img": "https://framerusercontent.com/images/qkgidSanQX93K9br5MViiNIpEk.jpg?width=640"
+   "title": "ChatGPT Plugins in 2026: What They Are and Which to Install",
+   "href": "/blog/chatgpt-plugins",
+   "img": "https://framerusercontent.com/images/o2DMo4PxPqH7kjDkvYxzl9sP5k.jpg?width=640"
   },
   {
    "kind": "Video",
    "meta": "31:10",
-   "title": "This AI Workflow Does the Job of an Entire Ad Agency (Full Guide)",
+   "title": "This AI System Does the Work of an Entire Ad Agency (Full Guide)",
    "href": "https://www.youtube.com/watch?v=uyNlOxehvVk",
    "img": "https://i.ytimg.com/vi/uyNlOxehvVk/mqdefault.jpg"
-  },
-  {
-   "kind": "Article",
-   "title": "How to Use the Meta Ad Library for Competitor Research",
-   "href": "/blog/meta-ad-library",
-   "img": "https://framerusercontent.com/images/zaXnzNiUjQNbcoUceMExczrtAU.jpg?width=640"
-  },
-  {
-   "kind": "Video",
-   "meta": "18:56",
-   "title": "These 8 AI Skills Will Make You Dangerously Good at Your Job in 2027",
-   "href": "https://www.youtube.com/watch?v=eCn8pZFDMso",
-   "img": "https://i.ytimg.com/vi/eCn8pZFDMso/mqdefault.jpg"
-  },
-  {
-   "kind": "Article",
-   "title": "Facebook Ad Copy: 40 Headlines From 4 Frameworks",
-   "href": "/blog/facebook-ad-copy",
-   "img": "https://framerusercontent.com/images/Qctt4l8kDfpAy7bmniuLpGOg1Hg.jpg?width=640"
   }
  ]
 }
