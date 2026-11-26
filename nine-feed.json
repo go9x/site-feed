@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-24T05:14:24Z",
+ "updated": "2026-11-26T05:17:44Z",
  "events": [
   {
    "title": "AI for Sales (Q4 2026)",
@@ -66,6 +66,14 @@
    "cover": "https://assets-v2.circle.so/76oo3dexs76rkhny9urd03trlnps",
    "circle": "https://academy.go9x.com/c/9x-live-d45ed9/build-a-claude-slides-design-system",
    "luma": "https://luma.com/9x-rep4"
+  },
+  {
+   "title": "AI for Operations (Q4 2026)",
+   "kind": "pro",
+   "start": "2026-12-01T16:00:00.000Z",
+   "end": "2026-12-01T17:00:00.000Z",
+   "cover": "https://assets-v2.circle.so/lzc5wejvoto49i3lmatobxouuqh1",
+   "circle": "https://academy.go9x.com/c/9x-live-d45ed9/ai-for-operations-q4-2026"
   }
  ],
  "latest": [
