@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-26T17:25:02Z",
+ "updated": "2026-11-27T05:16:34Z",
  "events": [
   {
    "title": "AI for Sales (Q4 2026)",
@@ -86,10 +86,17 @@
  ],
  "latest": [
   {
+   "kind": "Video",
+   "meta": "10:43",
+   "title": "Anthropic Just Dropped Claude Apps (Master it in 10 Minutes)",
+   "href": "https://www.youtube.com/watch?v=7yA4yMbB9xM",
+   "img": "https://i.ytimg.com/vi/7yA4yMbB9xM/mqdefault.jpg"
+  },
+  {
    "kind": "Article",
-   "title": "ChatGPT Work Course: Free 3-Hour Training for Beginners",
-   "href": "/blog/chatgpt-work-course",
-   "img": "https://framerusercontent.com/images/RiVF0WxI5BX2JMrbyjoLIef1o6g.jpg?width=640"
+   "title": "Claude App Ideas: 12 Apps to Build for Work (With Prompts)",
+   "href": "/blog/claude-app-ideas",
+   "img": "https://framerusercontent.com/images/fn5fcmBi73UJUeuurAiOmR0dDU.jpg?width=640"
   },
   {
    "kind": "Video",
@@ -100,9 +107,9 @@
   },
   {
    "kind": "Article",
-   "title": "How to Brief ChatGPT Work (With a Prompt Template)",
-   "href": "/blog/how-to-brief-chatgpt-work",
-   "img": "https://framerusercontent.com/images/9qNFWKYaUkVISzvtuwMgjAF52I.jpg?width=640"
+   "title": "Claude Apps: How to Turn Artifacts Into Mac and Windows Apps",
+   "href": "/blog/claude-apps",
+   "img": "https://framerusercontent.com/images/eu3rR2HsYE40vMRbBlapCmXKo2A.jpg?width=640"
   },
   {
    "kind": "Video",
@@ -113,16 +120,9 @@
   },
   {
    "kind": "Article",
-   "title": "ChatGPT Plugins in 2026: What They Are and Which to Install",
-   "href": "/blog/chatgpt-plugins",
-   "img": "https://framerusercontent.com/images/o2DMo4PxPqH7kjDkvYxzl9sP5k.jpg?width=640"
-  },
-  {
-   "kind": "Video",
-   "meta": "31:10",
-   "title": "This AI System Does the Work of an Entire Ad Agency (Full Guide)",
-   "href": "https://www.youtube.com/watch?v=uyNlOxehvVk",
-   "img": "https://i.ytimg.com/vi/uyNlOxehvVk/mqdefault.jpg"
+   "title": "ChatGPT Work Course: Free 3-Hour Training for Beginners",
+   "href": "/blog/chatgpt-work-course",
+   "img": "https://framerusercontent.com/images/RiVF0WxI5BX2JMrbyjoLIef1o6g.jpg?width=640"
   }
  ]
 }
