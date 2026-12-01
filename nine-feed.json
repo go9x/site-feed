@@ -1,71 +1,7 @@
 {
  "version": 1,
- "updated": "2026-11-27T05:16:34Z",
+ "updated": "2026-12-01T05:20:36Z",
  "events": [
-  {
-   "title": "AI for Sales (Q4 2026)",
-   "kind": "pro",
-   "start": "2026-11-03T16:00:00.000Z",
-   "end": "2026-11-03T17:00:00.000Z",
-   "cover": "https://assets-v2.circle.so/r7qiasr5fda1b79dbzcnoiukrjx1",
-   "circle": "https://academy.go9x.com/c/9x-live-d45ed9/ai-for-sales-q4-2026"
-  },
-  {
-   "title": "ChatGPT Work for Beginners",
-   "kind": "live",
-   "start": "2026-11-05T16:00:00.000Z",
-   "end": "2026-11-05T17:00:00.000Z",
-   "cover": "https://assets-v2.circle.so/z0jeab9qyvgfzed2iq8zqhoq5dc7",
-   "circle": "https://academy.go9x.com/c/9x-live-d45ed9/chatgpt-work-for-beginners-1cf652"
-  },
-  {
-   "title": "Building an AI CRM Manager",
-   "kind": "pro",
-   "start": "2026-11-10T16:00:00.000Z",
-   "end": "2026-11-10T17:00:00.000Z",
-   "cover": "https://assets-v2.circle.so/1rtcxam65o1p6iyhf1afjfrrmmum",
-   "circle": "https://academy.go9x.com/c/9x-live-d45ed9/building-an-ai-crm-manager"
-  },
-  {
-   "title": "Langdock for Beginners",
-   "kind": "live",
-   "start": "2026-11-11T16:00:00.000Z",
-   "end": "2026-11-11T17:00:00.000Z",
-   "cover": "https://assets-v2.circle.so/azjahv51wi3rr9fu49b0lvqdu4lz",
-   "circle": "https://academy.go9x.com/c/9x-live-d45ed9/langdock-for-beginners"
-  },
-  {
-   "title": "AI for Marketing (Q4 2026)",
-   "kind": "pro",
-   "start": "2026-11-18T16:00:00.000Z",
-   "end": "2026-11-18T17:00:00.000Z",
-   "cover": "https://assets-v2.circle.so/xnpyww0aap86frgwvcmx8k3mkx7s",
-   "circle": "https://academy.go9x.com/c/9x-live-d45ed9/ai-for-marketing-q4-2026"
-  },
-  {
-   "title": "Grokbot for Beginners",
-   "kind": "live",
-   "start": "2026-11-19T16:00:00.000Z",
-   "end": "2026-11-19T17:00:00.000Z",
-   "cover": "https://assets-v2.circle.so/fvxsv6whv9tmkk6cj65oe27amp3i",
-   "circle": "https://academy.go9x.com/c/9x-live-d45ed9/grokbot-for-beginners"
-  },
-  {
-   "title": "Building an AI Creative Team",
-   "kind": "pro",
-   "start": "2026-11-24T16:00:00.000Z",
-   "end": "2026-11-24T17:00:00.000Z",
-   "cover": "https://assets-v2.circle.so/1zm2kr7akvihgcllo2q1i0mksdlc",
-   "circle": "https://academy.go9x.com/c/9x-live-d45ed9/building-an-ai-creative-team"
-  },
-  {
-   "title": "Build a Claude Slides Design System",
-   "kind": "live",
-   "start": "2026-11-26T16:00:00.000Z",
-   "end": "2026-11-26T17:00:00.000Z",
-   "cover": "https://assets-v2.circle.so/76oo3dexs76rkhny9urd03trlnps",
-   "circle": "https://academy.go9x.com/c/9x-live-d45ed9/build-a-claude-slides-design-system"
-  },
   {
    "title": "AI for Operations (Q4 2026)",
    "kind": "pro",
