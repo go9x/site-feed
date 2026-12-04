@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-03T17:16:33Z",
+ "updated": "2026-12-04T05:11:13Z",
  "events": [
   {
    "title": "AI for Operations (Q4 2026)",
@@ -56,6 +56,12 @@
  ],
  "latest": [
   {
+   "kind": "Article",
+   "title": "What Is Claude 2.0? The New Claude, Explained (2026)",
+   "href": "/blog/what-is-claude-2-0",
+   "img": "https://framerusercontent.com/images/TmzUBGMmUXhHsawubbOczOy0w.jpg?width=640"
+  },
+  {
    "kind": "Video",
    "meta": "54:48",
    "title": "Every ChatGPT Work Concept Explained in Plain English",
@@ -64,9 +70,9 @@
   },
   {
    "kind": "Article",
-   "title": "Claude App Ideas: 12 Apps to Build for Work (With Prompts)",
-   "href": "/blog/claude-app-ideas",
-   "img": "https://framerusercontent.com/images/fn5fcmBi73UJUeuurAiOmR0dDU.jpg?width=640"
+   "title": "ChatGPT Usage Limits: How Work and Codex Allowances Work",
+   "href": "/blog/chatgpt-usage-limits",
+   "img": "https://framerusercontent.com/images/RlgoCYxSfzM0QRV1cDcXwB5NoNo.jpg?width=640"
   },
   {
    "kind": "Video",
@@ -77,9 +83,9 @@
   },
   {
    "kind": "Article",
-   "title": "Claude Apps: How to Turn Artifacts Into Mac and Windows Apps",
-   "href": "/blog/claude-apps",
-   "img": "https://framerusercontent.com/images/eu3rR2HsYE40vMRbBlapCmXKo2A.jpg?width=640"
+   "title": "ChatGPT Work vs Codex: What's the Difference and Which to Use",
+   "href": "/blog/chatgpt-work-vs-codex",
+   "img": "https://framerusercontent.com/images/5aocQDVMkCKzkGUxJJdPE7KZGPI.jpg?width=640"
   },
   {
    "kind": "Video",
@@ -87,12 +93,6 @@
    "title": "CHATGPT WORK FULL COURSE 3 HOURS For Beginners (2027)",
    "href": "https://www.youtube.com/watch?v=oF8v3Vd2ur0",
    "img": "https://i.ytimg.com/vi/oF8v3Vd2ur0/mqdefault.jpg"
-  },
-  {
-   "kind": "Article",
-   "title": "ChatGPT Work Course: Free 3-Hour Training for Beginners",
-   "href": "/blog/chatgpt-work-course",
-   "img": "https://framerusercontent.com/images/RiVF0WxI5BX2JMrbyjoLIef1o6g.jpg?width=640"
   }
  ]
 }
