@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-04T05:11:13Z",
+ "updated": "2026-12-10T05:13:06Z",
  "events": [
   {
    "title": "AI for Operations (Q4 2026)",
@@ -56,6 +56,13 @@
  ],
  "latest": [
   {
+   "kind": "Video",
+   "meta": "15:24",
+   "title": "Nano Banana 3 Just Changed Image Editing Forever (Tutorial)",
+   "href": "https://www.youtube.com/watch?v=RXMeuMluDU4",
+   "img": "https://i.ytimg.com/vi/RXMeuMluDU4/mqdefault.jpg"
+  },
+  {
    "kind": "Article",
    "title": "What Is Claude 2.0? The New Claude, Explained (2026)",
    "href": "/blog/what-is-claude-2-0",
@@ -86,13 +93,6 @@
    "title": "ChatGPT Work vs Codex: What's the Difference and Which to Use",
    "href": "/blog/chatgpt-work-vs-codex",
    "img": "https://framerusercontent.com/images/5aocQDVMkCKzkGUxJJdPE7KZGPI.jpg?width=640"
-  },
-  {
-   "kind": "Video",
-   "meta": "3:14:17",
-   "title": "CHATGPT WORK FULL COURSE 3 HOURS For Beginners (2027)",
-   "href": "https://www.youtube.com/watch?v=oF8v3Vd2ur0",
-   "img": "https://i.ytimg.com/vi/oF8v3Vd2ur0/mqdefault.jpg"
   }
  ]
 }
