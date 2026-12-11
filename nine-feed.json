@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-10T17:20:48Z",
+ "updated": "2026-12-11T05:14:13Z",
  "events": [
   {
    "title": "AI for Operations (Q4 2026)",
@@ -60,6 +60,12 @@
  ],
  "latest": [
   {
+   "kind": "Article",
+   "title": "Nano Banana 3 Examples: 5 Before-and-After Edits",
+   "href": "/blog/nano-banana-3-examples",
+   "img": "https://framerusercontent.com/images/IoTA7MJRSXeotxVKi4XiVLFbiJA.jpg?width=640"
+  },
+  {
    "kind": "Video",
    "meta": "15:24",
    "title": "Nano Banana 3 Just Changed Image Editing Forever (Tutorial)",
@@ -68,9 +74,9 @@
   },
   {
    "kind": "Article",
-   "title": "What Is Claude 2.0? The New Claude, Explained (2026)",
-   "href": "/blog/what-is-claude-2-0",
-   "img": "https://framerusercontent.com/images/TmzUBGMmUXhHsawubbOczOy0w.jpg?width=640"
+   "title": "Nano Banana 3 Pricing: Free Limits, Plans and API Costs",
+   "href": "/blog/nano-banana-3-pricing",
+   "img": "https://framerusercontent.com/images/3JV9ojXdMxzPtZtF4YEXFbvT1w0.jpg?width=640"
   },
   {
    "kind": "Video",
@@ -81,22 +87,16 @@
   },
   {
    "kind": "Article",
-   "title": "ChatGPT Usage Limits: How Work and Codex Allowances Work",
-   "href": "/blog/chatgpt-usage-limits",
-   "img": "https://framerusercontent.com/images/RlgoCYxSfzM0QRV1cDcXwB5NoNo.jpg?width=640"
+   "title": "Nano Banana 3 vs Nano Banana 2 vs Pro: Which Should You Use?",
+   "href": "/blog/nano-banana-3-vs-nano-banana-2",
+   "img": "https://framerusercontent.com/images/IM8M1rds72IoZQT1rpyXca8GU.jpg?width=640"
   },
   {
    "kind": "Video",
    "meta": "10:43",
-   "title": "Anthropic Just Dropped Claude Apps (Master it in 10 Minutes)",
+   "title": "The New Claude Apps Is Wild (Build your own desktop app in 10 Minutes!)",
    "href": "https://www.youtube.com/watch?v=7yA4yMbB9xM",
    "img": "https://i.ytimg.com/vi/7yA4yMbB9xM/mqdefault.jpg"
-  },
-  {
-   "kind": "Article",
-   "title": "ChatGPT Work vs Codex: What's the Difference and Which to Use",
-   "href": "/blog/chatgpt-work-vs-codex",
-   "img": "https://framerusercontent.com/images/5aocQDVMkCKzkGUxJJdPE7KZGPI.jpg?width=640"
   }
  ]
 }
