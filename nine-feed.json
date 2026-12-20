@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-15T17:15:23Z",
+ "updated": "2026-12-20T05:19:05Z",
  "events": [
   {
    "title": "AI for Operations (Q4 2026)",
@@ -53,49 +53,96 @@
    "end": "2026-12-17T17:00:00.000Z",
    "cover": "https://assets-v2.circle.so/zep1sbpo6v1q0816kzz33u4zc53p",
    "circle": "https://academy.go9x.com/c/9x-live-d45ed9/ai-for-roi-landing-initiatives-that-pay-back",
-   "luma": "https://luma.com/9x-se3n",
    "thumb": "https://go9x.github.io/site-feed/thumbs/2026-12-17-live.jpg"
+  },
+  {
+   "title": "Claude for Beginners",
+   "kind": "live",
+   "start": "2027-01-07T20:00:00.000Z",
+   "end": "2027-01-07T21:00:00.000Z",
+   "cover": "https://assets-v2.circle.so/uvbypxddtgj4gjetivo4bw9y57xd",
+   "circle": "https://academy.go9x.com/c/9x-live-d45ed9/claude-for-beginners-2027-01-07",
+   "luma": "https://luma.com/9x-4kvf"
+  },
+  {
+   "title": "Office hours with Jan",
+   "kind": "pro",
+   "start": "2027-01-11T21:00:00.000Z",
+   "end": "2027-01-11T22:00:00.000Z",
+   "cover": "https://assets-v2.circle.so/57unz8dx4krksk3qk2npr7ag6wsf",
+   "circle": "https://academy.go9x.com/c/9x-live-d45ed9/office-hours-with-jan-2027-01-11"
+  },
+  {
+   "title": "Bringing AI Into an Established Company",
+   "kind": "live",
+   "start": "2027-01-14T16:00:00.000Z",
+   "end": "2027-01-14T17:00:00.000Z",
+   "cover": "https://assets-v2.circle.so/jc1fjva5lsb0eh2zejrqe3pkpoai",
+   "circle": "https://academy.go9x.com/c/9x-live-d45ed9/how-to-bring-ai-into-an-established-company",
+   "luma": "https://luma.com/9x-2qcp"
+  },
+  {
+   "title": "AI for People Teams (Q1 2027)",
+   "kind": "pro",
+   "start": "2027-01-19T16:00:00.000Z",
+   "end": "2027-01-19T17:00:00.000Z",
+   "cover": "https://assets-v2.circle.so/d1jp7onsj5mo5webrk44jaigsoec",
+   "circle": "https://academy.go9x.com/c/9x-live-d45ed9/ai-for-people-teams-q1-2027"
+  },
+  {
+   "title": "Claude for Marketing",
+   "kind": "live",
+   "start": "2027-01-21T20:00:00.000Z",
+   "end": "2027-01-21T21:00:00.000Z",
+   "cover": "https://assets-v2.circle.so/t5q306fbqqxjayar83bayhordaej",
+   "circle": "https://academy.go9x.com/c/9x-live-d45ed9/claude-for-marketing-january-2027",
+   "luma": "https://luma.com/9x-1cxc"
+  },
+  {
+   "title": "AI for Management (Q1 2027)",
+   "kind": "pro",
+   "start": "2027-01-26T16:00:00.000Z",
+   "end": "2027-01-26T17:00:00.000Z",
+   "cover": "https://assets-v2.circle.so/ed72npnwpuhxe6ngog2nbp724ap6",
+   "circle": "https://academy.go9x.com/c/9x-live-d45ed9/ai-for-management-q1-2027"
   }
  ],
  "latest": [
   {
    "kind": "Article",
-   "title": "AI Implementation Roadmap: Free One-Page Template for 2027",
-   "href": "/blog/ai-implementation-roadmap",
-   "img": "https://framerusercontent.com/images/HGEhpnkGaNY35A8Sg9bNxMWHfMQ.jpg?width=640"
+   "title": "AI KPIs: What to Track to Prove AI Is Paying Off",
+   "href": "/blog/ai-kpis",
+   "img": "https://framerusercontent.com/images/3ne6McYqv36hY9VxW5KrnRU8yk.jpg?width=640"
   },
   {
    "kind": "Video",
-   "meta": "15:24",
+   "title": "Gemini 2.0 Is Insane (All Updates Explained)",
+   "href": "https://www.youtube.com/watch?v=P-PzNetOsaY",
+   "img": "https://i.ytimg.com/vi/P-PzNetOsaY/mqdefault.jpg"
+  },
+  {
+   "kind": "Article",
+   "title": "AI Adoption Framework: How to Get Your Team Using AI (and Prove It Pays Off)",
+   "href": "/blog/ai-adoption-framework",
+   "img": "https://framerusercontent.com/images/sLpuuzgvtClfsIHTpkP3waourk.jpg?width=640"
+  },
+  {
+   "kind": "Video",
    "title": "Nano Banana 3 Just Changed Image Editing Forever (Tutorial)",
    "href": "https://www.youtube.com/watch?v=RXMeuMluDU4",
    "img": "https://i.ytimg.com/vi/RXMeuMluDU4/mqdefault.jpg"
   },
   {
    "kind": "Article",
-   "title": "Nano Banana 3 Examples: 5 Before-and-After Edits",
-   "href": "/blog/nano-banana-3-examples",
-   "img": "https://framerusercontent.com/images/IoTA7MJRSXeotxVKi4XiVLFbiJA.jpg?width=640"
+   "title": "How to Prioritize AI Use Cases: A Simple Framework (With a Free Template)",
+   "href": "/blog/how-to-prioritize-ai-use-cases",
+   "img": "https://framerusercontent.com/images/1VnD8QHIIgStBfTauIRdbZhW0CM.jpg?width=640"
   },
   {
    "kind": "Video",
-   "meta": "54:48",
-   "title": "Every ChatGPT Work Concept Explained in Plain English",
+   "title": "Every ChatGPT Work Feature Explained for Normal People (Full Guide)",
    "href": "https://www.youtube.com/watch?v=GtS8fa6kfKs",
    "img": "https://i.ytimg.com/vi/GtS8fa6kfKs/mqdefault.jpg"
-  },
-  {
-   "kind": "Article",
-   "title": "Nano Banana 3 Pricing: Free Limits, Plans and API Costs",
-   "href": "/blog/nano-banana-3-pricing",
-   "img": "https://framerusercontent.com/images/3JV9ojXdMxzPtZtF4YEXFbvT1w0.jpg?width=640"
-  },
-  {
-   "kind": "Video",
-   "meta": "10:43",
-   "title": "The New Claude Apps Is Wild (Build your own desktop app in 10 Minutes!)",
-   "href": "https://www.youtube.com/watch?v=7yA4yMbB9xM",
-   "img": "https://i.ytimg.com/vi/7yA4yMbB9xM/mqdefault.jpg"
   }
  ]
 }
