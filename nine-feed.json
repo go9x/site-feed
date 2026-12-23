@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-20T05:19:05Z",
+ "updated": "2026-12-23T05:17:54Z",
  "events": [
   {
    "title": "AI for Operations (Q4 2026)",
@@ -105,14 +105,23 @@
    "end": "2027-01-26T17:00:00.000Z",
    "cover": "https://assets-v2.circle.so/ed72npnwpuhxe6ngog2nbp724ap6",
    "circle": "https://academy.go9x.com/c/9x-live-d45ed9/ai-for-management-q1-2027"
+  },
+  {
+   "title": "Build Your Agent OS (Public Kickoff)",
+   "kind": "live",
+   "start": "2027-01-28T16:00:00.000Z",
+   "end": "2027-01-28T17:00:00.000Z",
+   "cover": "https://assets-v2.circle.so/56fypt9u6hp64uj1i3jbzzh4umlk",
+   "circle": "https://academy.go9x.com/c/9x-live-d45ed9/build-your-agent-os-public-kickoff",
+   "luma": "https://luma.com/9x-63w3"
   }
  ],
  "latest": [
   {
    "kind": "Article",
-   "title": "AI KPIs: What to Track to Prove AI Is Paying Off",
-   "href": "/blog/ai-kpis",
-   "img": "https://framerusercontent.com/images/3ne6McYqv36hY9VxW5KrnRU8yk.jpg?width=640"
+   "title": "Gemini vs ChatGPT vs Claude: How to Choose the Right AI for Your Work",
+   "href": "/blog/gemini-vs-chatgpt-vs-claude",
+   "img": "https://framerusercontent.com/images/vExNjDMevw1VAPaUPjLPTdGKC8.jpg?width=640"
   },
   {
    "kind": "Video",
@@ -122,9 +131,9 @@
   },
   {
    "kind": "Article",
-   "title": "AI Adoption Framework: How to Get Your Team Using AI (and Prove It Pays Off)",
-   "href": "/blog/ai-adoption-framework",
-   "img": "https://framerusercontent.com/images/sLpuuzgvtClfsIHTpkP3waourk.jpg?width=640"
+   "title": "Gemini Usage Limits: How Much Each Plan Really Gets",
+   "href": "/blog/gemini-usage-limits",
+   "img": "https://framerusercontent.com/images/dYBhfnwj8ZFM3QIE1poOShZ0cnA.jpg?width=640"
   },
   {
    "kind": "Video",
@@ -134,13 +143,13 @@
   },
   {
    "kind": "Article",
-   "title": "How to Prioritize AI Use Cases: A Simple Framework (With a Free Template)",
-   "href": "/blog/how-to-prioritize-ai-use-cases",
-   "img": "https://framerusercontent.com/images/1VnD8QHIIgStBfTauIRdbZhW0CM.jpg?width=640"
+   "title": "Which Gemini Model Is Best? Helium vs Hydrogen vs Neon vs Carbon",
+   "href": "/blog/best-gemini-model",
+   "img": "https://framerusercontent.com/images/H9H3ZbwwJmEt7OHdjVIBnFIswyI.jpg?width=640"
   },
   {
    "kind": "Video",
-   "title": "Every ChatGPT Work Feature Explained for Normal People (Full Guide)",
+   "title": "Master ChatGPT in 55 Minutes: Every Feature Explained for Normal People",
    "href": "https://www.youtube.com/watch?v=GtS8fa6kfKs",
    "img": "https://i.ytimg.com/vi/GtS8fa6kfKs/mqdefault.jpg"
   }
